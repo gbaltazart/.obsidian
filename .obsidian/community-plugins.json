@@ -1,8 +1,7 @@
 [
   "obsidian-relative-line-numbers",
-  "obsidian-vimrc-support",
   "lazy-plugins",
-  "obsidian-style-settings",
+  "obsidian-vimrc-support",
   "calendar",
-  "obsidian-latex-suite"
+  "obsidian-style-settings"
 ]

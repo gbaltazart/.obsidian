@@ -34,13 +34,13 @@
         "startupType": "instant"
       },
       "pseudo-mica": {
-        "startupType": "disabled"
+        "startupType": "short"
       },
       "calendar": {
         "startupType": "instant"
       },
       "obsidian-latex-suite": {
-        "startupType": "instant"
+        "startupType": "short"
       }
     }
   }
